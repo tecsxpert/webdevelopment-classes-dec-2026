@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="author" content="Jacob Dennis P">
+        <meta name="description" content="Learn Web Development 101 - CSS fundamentals">
+        <title>JS | Web Development Fundamentals</title>
+    </head>
+    <body>
+        <button type="button" onclick="document.write('Item injected after button click')">click me</button>
+
+        <script>
+        //     name="Jacob Dennis P"
+        //     a = `Hi ${name} there`
+        //     console.log(a)
+
+        //     x=10;
+        //     isReading=null;
+
+        //     let car = {
+        //         "model":"BMW X3",
+        //         "color":"white",
+        //         "doors":5
+        //     }
+
+        //     let colors = ["Blue", "Green", "Yello", "White"]
+        //    // console.log("Hellow World")
+        //     /*alert("SHow ALert")
+        //     document.write(":Test document")*/
+
+        //     let greeting = function(){
+        //         return "Hello World 2";
+        //     }
+
+        //     console.log(greeting())
+
+        //Arithmatic
+        /*
+            + a+b
+            - a-b
+            * a*b
+            / a/b
+            % a%b
+        */
+       
+        //Comparison
+        /*
+            ==  Equaal to a==b
+            === Identical to a===b
+            !=  Not Equal to a!=b
+            !== Not Identical to a!==b
+            >   Greater than a>b
+            <   Less than a<b
+            >=  Greater than or Equal to a>=b
+            <=  Less than or Equal to a<=b
+        */
+        //Logical
+        /*
+            && Logical AND a && b
+            || Logical OR a || b
+            ! Logical Not !a
+        */
+
+
+        //Conditional Statements
+
+        // key1 = 100
+        // key2 = 20
+        // //if(condition) and  if else 
+        // if(key1 < key2){
+        //     console.log("Key 1 is less than key 2")
+        // }else{
+        //     console.log("Key 1 is greater than key 2")
+        // }
+
+        // //if else if else
+        // let now = new Date()
+        // let dayOfWeek = now.getDay()
+        
+        // if(dayOfWeek == 5){
+        //     alert("Have a nice weekend!")
+        // }else if(dayOfWeek == 0){
+        //     alert("Have a nice sunday!")
+        // }else{
+        //     alert("Have a nice day!")
+        // }
+
+        //switch case
+
+        /* let d = new Date()
+
+        switch(d.getDay()){
+            case 0:alert("Today is Sunday");
+            break;
+            case 1:alert("Today is Monday");
+            break;
+            case 2:alert("Today is Tuesday");
+            break;
+            case 3:alert("Today is Wednesday");
+            break;
+            case 4:alert("Today is Thursday");
+            break;
+            case 5:alert("Today is Friday");
+            break;
+            case 6:alert("Today is Saturday");
+            break;
+            default:alert("Invalid Day");
+        } */
+
+        let color1 = "Red"
+        let color2 = "Blue"
+        let color3 = "Green"
+
+        let colors = ["Red", "Blue", "Green"]
+
+        console.log(colors.length)
+        console.log(colors[0])
+        console.log(colors[1])
+        console.log(colors[2])
+
+        //Looping
+        //while - when the condition needs to be checked before executing the loop
+        x=1;
+        while(x < 10){
+            console.log(`X value is ${x}`)
+            x++;
+        }
+        
+        //do-while - when the condition needs to be checked after executing the loop
+        y=10;
+        do{
+            console.log(`Y value is ${y}`)
+            y++
+        }while(y<5);
+
+        //for - when the number of iterations is known
+        for(i=0; i < 10; i++){
+            console.log(`I value is ${i}`)
+        }
+
+
+        //for-in -  for loop but for working with properties of an object
+        let student = {
+            "name":"Jacob Dennis P",
+            "age":22,
+            "course":"Web Development"
+        }
+
+        for(let details in student){
+            document.write ("<p>"+details+": "+student[details]+"</p>")
+        }
+
+        //for of - but loops over iterable objects such as arrays and strings
+        for(let character of student.name){
+            console.log(character)
+        }
+        </script>
+    </body>
+</html>
