@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="author" content="Jacob Dennis P">
+        <meta name="description" content="Learn Web Development 101 - CSS fundamentals">
+        <title>JSON | Web Development Fundamentals</title>
+    </head>
+    <body>
+        <script>
+            let book = {
+                "title":"Harry potter and the goblet of fire",
+                "author":"J. K Rowling",
+                "year_publish":2000
+            }
+
+            book_json = JSON.stringify(book)
+
+            fetch('https://jsonplaceholder.typicode.com/posts/1')
+            .then(response => response.json())
+            .then(json => console.log(json))
+            console.log(book)
+            console.log(book_json)
+        </script>
+    </body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="author" content="Jacob Dennis P">
+        <meta name="description" content="Learn Web Development 101 - CSS fundamentals">
+        <title>Jquery Animation | Web Development Fundamentals</title>
+    </head>
+    <body>
+        <button type="button" id="myButton">click me</button>
+        <button type="button" id="myButton2">Hoverable Button</button>
+        <input type="text" id="myInput" placeholder="Type something here">
+
+        <form id="myForm">
+            <input type="text" name="name" placeholder="Enter your name">
+            <button type="submit">Submit</button>
+        </form>
+        <script src="https://code.jquery.com/jquery-3.8.0.js" integrity="sha256-/kBJEgNvXFuC0vfFREdzfv7vyPT1es3X+YuHXzwOmtA=" crossorigin="anonymous"></script>
+        <script>
+           
+            $(document).ready(function(){
+                $("#myButton").click(function(){
+                    $(this).slideUp();
+                })
+
+                $("#myButton2").dblclick(function(){
+                    $("#myButton").slideDown();
+                })
+            })
+        </script>
+    </body>
+</html>

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="author" content="Jacob Dennis P">
+        <meta name="description" content="Learn Web Development 101 - CSS fundamentals">
+        <title>CSS | Web Development Fundamentals</title>
+        <link href="styles/style.css" rel="stylesheet">
+        <style>
+            header {
+             
+            }
+            #temp-link{
+               
+            }
+            .nav-link{
+                color:white;
+            }
+            body{
+                /* background-image: url("https://images.pexels.com/photos/40327209/pexels-photo-40327209.jpeg?_gl=1*10u02zm*_ga*MTg5MzA2Mjg5MS4xNzgxNjE3ODMw*_ga_8JE65Q40S6*czE3OTc1OTkxODAkbzQkZzEkdDE3OTc1OTkxODUkajU1JGwwJGgw");
+                background-repeat: no-repeat;
+                background-position: center;
+                background-attachment: fixed;
+                background-size: cover; */
+            }
+
+            /* font-family, font-style, font-weight, font-size and font-variant*/
+            #font-test{
+                font-family: Arial, Helvetica, sans-serif;
+                font-style: normal;
+                font-size : 12px;
+                font-weight: lighter;
+                font-variant:normal
+            }
+
+            /* text-align, text-decoration, text-transform, text-indent, line-height, letter-spacing, word-spacing*/
+            #text-test{
+                text-align: center;
+                color: blue;
+                text-decoration: none;
+                text-transform: capitalize;
+                text-indent: 20px;
+                letter-spacing: 1px;
+                word-spacing: 12px;
+                line-height: 2.5;
+            }
+
+            /* link, visited, active, hover*/
+            a:link{
+                color:#ff0000;
+                text-decoration: none;
+                border-bottom: 1px solid 
+
+            }
+            a:visited{
+                color:green;
+            }
+            a:hover{
+                color:chocolate;
+                border-bootom:none;
+            }
+            a:active{
+                color:purple
+            }
+
+            /* Table, border, padding, margin, width, height, background-color, color*/
+            table, th, td{
+                border: 1px solid black;
+                border-collapse: collapse;
+                padding: 10px;
+                width: 20%;
+            }
+
+            th{
+                height: 50px;
+                text-align: left;
+            }
+
+            tbody tr:nth-child(odd){
+                background-color: #f2f2f2;
+            }
+
+        </style>
+    </head>
+    <body>
+        <header>
+            <ul>
+                <li><a id="temp-link" href="../html/index.html">HTML</a></li>
+                <li><a class="nav-link" href="index.html">CSS</a></li>
+                <li><a class="nav-link" href="../js/index.html">JavaScript</a></li>
+            </ul>
+        </header>
+
+        <p id="font-test">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        <p id="text-test">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>id</th>
+                    <th>Name</th>
+                    <th>Age</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>Jacob</td>
+                    <td>22</td>
+                </tr>
+                 <tr>
+                    <td>2</td>
+                    <td>Dennis</td>
+                    <td>21</td>
+                </tr>
+                 <tr>
+                    <td>3</td>
+                    <td>Jerome</td>
+                    <td>24</td>
+                </tr>
+            </tbody>
+        </table>
+    </body>
+</html>

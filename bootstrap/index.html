@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="author" content="Jacob Dennis P">
+        <meta name="description" content="Learn Web Development 101 - CSS fundamentals">
+        <title>Bootstrap | Web Development Fundamentals</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+
+    </head>
+    <body>
+        <header>
+            <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+                <div class="container">
+                    <a class="navbar-brand" href="#">
+                        InternTrail
+                    </a>
+                    <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbar">
+                        <ul class="navbar-nav ms-auto">
+                            <li class="nav-item">
+                                <a class="nav-link" href="">Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="">Contact</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </header>
+        <main>
+            <div class="container mt-5 mb-5">
+                <div class="row justify-content-center">
+                    <div class="col-md-10 col-lg-8">
+                        <div class="card shadow">
+                            <div class="card-header bg-primary text-white p-3">
+                                <h4 class="mb-0">Studdent Internship Registration Form</h4>
+                                <small>Fill in your personal details</small>
+                            </div>
+                            <div class="card-body p-4">
+                                <form>
+                                    <h5 class="mb-3">Personal Information</h5>
+                                    <div class="row mb-3">
+                                        <div class="col-md-6">
+                                            <label class="form-label" for="intern_full_name">Enter you Full Name</label>
+                                            <input type="text" class="form-control" name="full_name" id="intern_full_name" placeholder="Enter you Fullname">
+                                        </div>
+                                    
+                                        <div class="col-md-6">
+                                            <label class="form-label" for="intern_email">Enter you Email</label>
+                                            <input type="email" class="form-control" name="email" id="intern_email" placeholder="Enter you Email">
+                                        </div>
+                                    </div>
+                                    <div class="row mb-3">
+                                        <div class="col-md-6">
+                                            <label class="form-label" for="intern_phone_number">Enter you Phone number</label>
+                                            <input type="tel" class="form-control" name="phone_number" id="intern_phone_number" placeholder="Enter you Fullname">
+                                        </div>
+                                        <div  class="col-md-6" >
+                                            <label class="form-label">Enter you Date of Birth</label>
+                                            <input class="form-control" type="date" name="dob" id="intern_dob" >
+                                        </div>
+                                    </div>
+                                    <div class="row mb-3">
+                                        <div class="col-md-6">
+                                            <label class="form-label">Select your Gender</label>
+                                            <select class="form-select" name="gender" id="intern_gender">
+                                                <option>Choose a Gender</option>
+                                                <option value="male">Male</option>
+                                                <option value="female">Female</option>
+                                                <option value="na">Rather not say</option>
+                                            </select>
+                                        </div>
+                                    </div>
+                                    <hr class="my-4">
+                                    <h5 class="mb-3">Course Information</h5>
+                                    <div class="row mb-3">
+                                        <div class="col-md-6">
+                                            <label class="form-label">Select Course</label>
+                                            <select class="form-select" name="course" id="intern_course">
+                                                <option>Choose a Course</option>
+                                                <option value="fullstack">Full Stack Web Development</option>
+                                                <option value="cybersecurity">Cyber Security</option>
+                                                <option value="genai">Generative AI</option>
+                                                <option value="cloudcomputing">Cloud Computing</option>
+                                            </select>
+                                        </div>
+                                        <div  class="col-md-6">
+                                            <label class="form-label">Learning mode</label>
+                                            <div class="form-check">
+                                                <input type="radio" class="form-check-input" name="learning_mode" id="intern_learning_mode_online" value="online"><label class="form-check-label" for="intern_learning_mode_online">Online</label>
+                                            </div>
+                                            <div class="form-check">
+                                                <input type="radio" class="form-check-input" name="learning_mode" id="intern_learning_mode_offline" value="online"><label class="form-check-label" for="intern_learning_mode_offline">Offline</label>
+                                            </div>
+                                        </div>
+                                        
+                                    </div>
+                                    <div class="row mb-3">
+                                        <div class="col-md-12">
+                                            <label class="form-label">Address</label>
+                                            <textarea class="form-control" name="address" id="intern_address" placeholder="Enter you address"></textarea>
+                                        </div>
+                                    </div>
+                                     <div class="row mb-3">
+                                        <div class="col-md-12">
+                                            <button class="btn btn-primary" type="button">Submit</button>
+                                       
+                                            <button class="btn btn-secondary" type="button">Cancel</button>
+                                        </div>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+        <footer></footer>
+        <script src="https://code.jquery.com/jquery-3.8.0.js" integrity="sha256-/kBJEgNvXFuC0vfFREdzfv7vyPT1es3X+YuHXzwOmtA=" crossorigin="anonymous"></script>
+        <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.min.js" integrity="sha384-89aa4glufciPv46aKltztWQEmk+Tu9W2RhzXr6VcnUUEub7F8+06RcL2RYLCOHUq" crossorigin="anonymous"></script>
+        <script>
+           
+        </script>
+    </body>
+</html>
